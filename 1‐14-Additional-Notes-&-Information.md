@@ -113,3 +113,56 @@ The author claims that powerful institutions, including governments (US, UK), la
 ## **Caveats:**
 
 It is crucial to note that the provided excerpts present a highly conspiratorial viewpoint. The claims made are sweeping and often lack conventional factual support, relying heavily on alleged secret knowledge, unverified reports, and speculative connections between individuals and events. Many accusations are presented as fact without rigorous substantiation, and the narrative connects disparate phenomena under a single, overarching "Deep State" conspiracy controlled by alleged Luciferian forces. The document uses inflammatory language and demonizes individuals and groups based on their alleged ties to this purported network. Therefore, the information presented should be treated with extreme caution and critically evaluated for its factual basis. This briefing document is solely a summary of the themes and ideas presented _within_ the source material, not an endorsement of their veracity.
+
+---
+
+# **Glossary of Key Terms**
+
+- **Pedophilia:** Originating from the Greek words "paidos" (child) and "philia" (loving), the text defines it as a sexual desire for prepubescent children.
+- **Pedophilic Disorder:** The diagnosis assigned in the DSM-5 to adults who have sexual desire for prepubescent children, meeting specific criteria related to fantasies, urges, behaviors, age, and distress or difficulty.
+- **Paraphilia:** A class of atypical sexual disorders that includes Pedophilic Disorder and Hebephilia.
+- **DSM-5:** The 5th edition of the Diagnostic and Statistical Manual of Mental Disorders published by the American Psychiatric Association, which includes the diagnosis of Pedophilic Disorder.
+- **Hebephilia:** A type of paraphilia discussed in the text as a proposed extension of pedophilia attraction, reserved for children in pubescence, typically aged 13-14.
+- **Big Pharma:** A term used in the text to refer to the giant pharmaceutical industry, which the author claims influences psychiatric diagnoses for profit.
+- **Order of St. John / Order of Hospitallers / Knights of Malta:** A historical military and religious order that originated in Jerusalem and later relocated to Rhodes and Malta, eventually becoming the Sovereign Military Order of Malta (SMOM).
+- **Sovereign Military Order of Malta (SMOM):** The formalized and enduring evolution of the Order of St. John, recognized as a sovereign entity with diplomatic relations and members often holding high ranks in various nations.
+- **Knights Templar:** Another secret military Christian order contemporary to the Order of Hospitallers, whose disbandment is said to have benefited the Knights of Malta.
+- **Jesuit Order:** A Vatican militia founded in the 16th century, described as being secretly guarded and dangerous, and which the text claims subordinated the SMOM at one point.
+- **Grand Master:** The lifetime elected leader of the Order of Malta, approved by the pope, and typically of exclusive Illuminati bloodline, holding head of state status.
+- **Illuminati:** An alleged secret society, the text mentioning its origins in Spain with the Alumbrados and later linked to Adam Weishaupt, purportedly influencing various other secret groups and global control.
+- **Rothschilds:** A powerful banking family dynasty that the text claims controls a vast network of central banks and holds immense global wealth and influence.
+- **City of London:** Referred to as an independent sovereign corporation ("the Crown") apart from England, where the Bank of England is housed and allegedly controlled by the Rothschilds.
+- **US Federal Reserve:** Described as a privately owned foreign cartel controlled by the Rothschilds.
+- **Baphomet:** A mysterious head or skull whose image became associated with the Templar Knights and later morphed into a grotesque horned goat-headed figure by the 19th century, purportedly a patron deity.
+- **Sabbatai Zevi:** A Sephardic rabbi and cabbalist who claimed to be the Jewish Messiah in the 17th century, preaching an antinomian philosophy of achieving divinity through sin.
+- **Jacob Frank / Sabbatean-Frankists:** A successor to Sabbatai Zevi who took his antinomian teachings further, advocating for the violation of boundaries and taboos, including ritualized orgies, incest, and pedophilia.
+- **Alumbrados:** A Luciferian worshipping group in Spain in the 15th century, from which the text claims the Illuminati originated.
+- **Deep State:** A term used to refer to a hidden crime cabal, including figures like the Clintons and Podesta brothers, bent on destroying the United States according to the text.
+- **Operation Yewtree:** A police investigation in the UK into historical child sexual abuse allegations, particularly concerning figures from the BBC and other institutions.
+- **Operation Hydrant:** Another large-scale police investigation into historical child sexual abuse in the UK mentioned alongside Operation Yewtree.
+- **Jimmy Savile:** A prominent BBC personality and philanthropist extensively discussed in the text as a prolific child sex offender and alleged central figure in a British Establishment pedophilia network.
+- **Yorkshire Ripper:** Peter Sutcliffe, a serial killer in the UK, with whom Jimmy Savile is alleged to have been friends or partners-in-crime in the text.
+- **Necrophilia:** Sexual attraction to or sexual acts with corpses, which Jimmy Savile was accused of engaging in in the text.
+- **Dark Triad:** A term used to describe a constellation of personality traits: psychopathy, Machiavellianism, and narcissism, attributed to Jimmy Savile in the text.
+- **Eminence Grise:** A "grey, shadowy figure in the background" who gets things done secretly, a description Jimmy Savile used for himself.
+- **I'm Above the Law:** A phrase purportedly used by powerful figures like Bob Geldof and Jimmy Savile to assert their impunity from legal consequences.
+- **Operation Ore:** A National Criminal Intelligence Service operation in Britain in 1999 that compiled a list of child pornographers and pedophiles.
+- **Dolphin Square:** An apartment complex in London mentioned as a location where political figures and others allegedly engaged in illicit activities, including those involving children.
+- **Brexit:** The UK's withdrawal from the European Union, which the text suggests was scheduled to distract from investigations into child abuse.
+- **Cyril Smith:** A Liberal Democrat MP and close friend of Jimmy Savile, also accused in the text of extensive child sexual abuse and being protected by the British Establishment.
+- **Knowl View:** A special school where Cyril Smith was a governor and where abuse is alleged to have occurred.
+- **Kincora:** A boys' home in Northern Ireland linked in the text to the pedophilia activities of Jimmy Savile and Cyril Smith.
+- **Elm Guest House:** Another location linked in the text to the pedophilia activities of Jimmy Savile and Cyril Smith.
+- **VIP Pedophilia Ring:** A term used to describe a network of powerful individuals involved in child sexual abuse, allegedly including politicians, royalty, and members of secret societies.
+- **Child Trafficking:** The illegal trade of children, which the text claims is a booming global business.
+- **DynCorp:** A US private contractor accused in the text of having employees involved in child sex trafficking rings in various global hotspots.
+- **United Nations (UN):** Described as a "Rockefeller globalist creation" and accused of having "peacekeeping" forces involved in perverse activities.
+- **Greater Israel Project:** A geopolitical strategy mentioned in the text as a "divide and conquer" approach replicated in various regions and potentially linked to figures like Cliff Richard.
+- **Tavistock:** A term likely referring to the Tavistock Institute or similar entities, linked to mind control in the text in relation to EMI records and Cliff Richard.
+- **MI5/MI6:** British intelligence agencies mentioned as being involved in protecting the alleged pedophilia network and taking orders from royalty and government.
+- **Gladio Operations:** Secret paramilitary operations linked to the CIA and NATO, mentioned in the text in relation to criminal activities involving the P2 lodge, Malta Order, and Vatican.
+- **P2 (Propaganda Due):** A powerful Masonic lodge in Italy mentioned in the text as having overlapping membership with the Malta Knights and being involved in criminal activities.
+- **Opus Dei:** A Catholic organization whose members are described as having expanded into powerful institutions and one of whose devotees, Robert Hanssen, is described as a damaging US spy.
+- **Black Pope:** A term used for the Jesuit general, described as sitting atop a "demonic human predator food chain" alongside the white pope and other elite groups.
+- **New World Disorder:** A term used to describe the state of global affairs, linked to the CIA's primary function and the Rothschild central banking cabal.
+- **False Flag:** An operation designed to deceive, such as staged mass shootings or biological warfare terrorism, mentioned in the text in relation to gun control agendas and public health scares.

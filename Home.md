@@ -1,1 +1,3 @@
-Welcome to the pdo-empire-notes wiki!
+# Urban's Extended Notes on Joachim Hagopian's P3dophile Empire
+### Article Links (Pt. 1 & 2)
+...

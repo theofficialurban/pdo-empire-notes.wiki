@@ -1,3 +1,3 @@
-# Urban's Extended Notes on Joachim Hagopian's P3dophile Empire
+# Urban's Extended Notes on Joachim Hagopian's [P3dophile Empire](https://pedoempire.org/)
 ### Article Links (Pt. 1 & 2)
 ...
